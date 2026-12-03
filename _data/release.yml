@@ -1,14 +1,14 @@
 # Written by tool/publish_site_release.dart. Do not hand-edit
 # between releases; run the tool again instead.
 # The landing pages read only these values.
-version: "1.0.14"
-build: "4023"
-tag: "app-v1.0.14"
+version: "1.0.17"
+build: "4030"
+tag: "app-v1.0.17"
 abi: "arm64-v8a"
-size_bytes: "28823374"
-sha256: "590bb36f4a56a4fcb16a1ab362b0b50f9115636b00d8ff20d0135d5d9b523743"
+size_bytes: "96272945"
+sha256: "bf42b0d43d3d27dd7210027c6ae2301d258a69852308b1a8448d3d4f4be6aaae"
 min_android: "Android 10 (API 29)"
-released_at: "2026-11-22"
-download_url: "https://github.com/zdnet214/ps-mobile-legal/releases/download/app-v1.0.14/PixelStudio-1.0.14-arm64-v8a.apk"
+released_at: "2026-12-03"
+download_url: "https://github.com/zdnet214/ps-mobile-legal/releases/download/app-v1.0.17/PixelStudio-1.0.17-arm64-v8a.apk"
 latest_url: "https://github.com/zdnet214/ps-mobile-legal/releases/latest/download/psmobile-arm64-v8a.apk"
-notes_url: "https://github.com/zdnet214/ps-mobile-legal/releases/tag/app-v1.0.14"
+notes_url: "https://github.com/zdnet214/ps-mobile-legal/releases/tag/app-v1.0.17"
