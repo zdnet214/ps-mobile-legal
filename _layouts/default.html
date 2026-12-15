@@ -51,6 +51,8 @@
     li { margin: 0.35em 0; }
     a { color: var(--accent); overflow-wrap: anywhere; }
     .meta { color: var(--muted); font-size: 0.92rem; margin: 0 0 1.4em; }
+    .site-brand { display: block; margin: 0 0 18px; }
+    .site-brand img { display: block; height: 28px; width: auto; }
     nav { margin-top: 20px; color: var(--muted); font-size: 0.92rem; }
     nav a { margin-right: 14px; }
     footer { color: var(--muted); font-size: 0.85rem; margin-top: 24px; }
@@ -58,6 +60,23 @@
 </head>
 <body>
   <main>
+    <header class="site-brand">
+      {% if page.lang == 'en' %}
+      <a href="{{ '/en/' | relative_url }}">
+        <picture>
+          <source srcset="{{ '/assets/brand/wordmark_en.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+          <img src="{{ '/assets/brand/wordmark_en_paper.png' | relative_url }}" alt="Pixel Studio" width="960" height="275">
+        </picture>
+      </a>
+      {% else %}
+      <a href="{{ '/' | relative_url }}">
+        <picture>
+          <source srcset="{{ '/assets/brand/wordmark_zh.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+          <img src="{{ '/assets/brand/wordmark_zh_paper.png' | relative_url }}" alt="方寸光影" width="968" height="237">
+        </picture>
+      </a>
+      {% endif %}
+    </header>
     <article>
       <h1>{{ page.title }}</h1>
       <p class="meta">

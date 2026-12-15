@@ -2,8 +2,8 @@
 title: Privacy Policy
 layout: default
 lang: en
-version: 1.2
-last_updated: 2026-11-16
+version: 1.3
+last_updated: 2026-12-10
 permalink: /privacy/en/
 ---
 Pixel Studio is an offline photo tool for Android. This policy explains what the app does with your information, what it does not do, and the choices you have.
@@ -35,6 +35,7 @@ We do not receive copies of this information. It is processed locally by the app
 
 - **Photo library access.** Android grants the app access to your photos so it can show the library and save results. On Android 14 and later you can allow access to selected photos only. You can change or revoke this permission in system settings at any time.
 - **No network permission.** The app does not declare the Android `INTERNET` permission. It cannot send your photos or usage data to a server.
+- **Sharing.** When you hand a gallery file to an app such as WeChat through the Android share sheet, the app only provides that existing file. The app itself has no network permission; the receiving app handles the photo under its own privacy policy.
 
 If a future version needs a new permission, we will update this policy and the app's permission explanation before that version is released.
 
@@ -58,6 +59,8 @@ Under the PIPL, we process the photos and settings you choose at your instructio
 ## 7. Sharing and international transfers
 
 We do not sell, rent, trade or share your photos or app data. We do not operate a server that receives them, so there is no international transfer of your photos by us.
+
+If you hand a gallery file to an app such as WeChat through the Android share sheet, the receiving app handles the photo under its own privacy policy; we do not receive a copy.
 
 The app is distributed through Google Play. Google processes installation, account and payment data under its own privacy policy. If you open the online version of this policy, the hosting provider processes the request as described in section 15.
 

@@ -40,10 +40,11 @@
       font-size: 0.92rem;
       color: var(--muted);
     }
-    .brand { display: flex; align-items: baseline; gap: 8px; font-weight: 600; color: var(--fg); }
-    .brand .latin { font-weight: 400; color: var(--muted); }
+    .brand { display: flex; align-items: center; }
+    .brand img { display: block; height: 26px; width: auto; }
     .hero { padding: 56px 0 8px; }
-    .hero h1 { font-size: clamp(2rem, 5vw, 2.9rem); line-height: 1.15; margin: 0 0 0.2em; }
+    .hero h1 { margin: 0 0 0.55em; line-height: 0; }
+    .hero h1 img { display: block; width: min(360px, 78vw); height: auto; }
     .hero .tagline { color: var(--accent); font-size: 1.05rem; margin: 0 0 1em; }
     .hero .intro { color: var(--muted); max-width: 44em; margin: 0 0 1.6em; }
     section { padding: 40px 0; border-top: 1px solid var(--line); }
@@ -124,15 +125,18 @@
 <body>
   <header class="bar">
     <span class="brand">
-      {{ copy.hero.name | default: site.title }}
-      <span class="latin">{{ copy.hero.latin }}</span>
+      {% if page.lang == 'en' %}
+      <img src="{{ '/assets/brand/wordmark_en.png' | relative_url }}" alt="{{ copy.hero.latin | default: site.title }}" width="960" height="275">
+      {% else %}
+      <img src="{{ '/assets/brand/wordmark_zh.png' | relative_url }}" alt="{{ copy.hero.name | default: site.title }}" width="968" height="237">
+      {% endif %}
     </span>
     <a href="{{ copy.language_switch.url | relative_url }}" hreflang="{% if page.lang == 'en' %}zh-Hans{% else %}en{% endif %}">{{ copy.language_switch.label }}</a>
   </header>
 
   <main>
     <div class="hero">
-      <h1>{{ copy.hero.name | default: site.title }}</h1>
+      <h1><img src="{{ '/assets/brand/wordmark_lockup.png' | relative_url }}" alt="{{ copy.hero.name }} · {{ copy.hero.latin }}" width="968" height="416"></h1>
       <p class="tagline">{{ copy.hero.tagline }}</p>
       <p class="intro">{{ copy.hero.intro }}</p>
     </div>
