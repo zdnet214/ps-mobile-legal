@@ -2,13 +2,13 @@
 # between releases; run the tool again instead.
 # The landing pages read only these values.
 version: "1.0.17"
-build: "4039"
+build: "4041"
 tag: "app-v1.0.17"
 abi: "arm64-v8a"
-size_bytes: "96713511"
-sha256: "bd5f7b32f3bcdd95d117375472d57af9dc00764b7323c5ef48e8498212ecb190"
+size_bytes: "96093507"
+sha256: "760b6eddc9409e2afb212a04dcfcf60fc4723e9c1f8bf10eab79acda5bbcc068"
 min_android: "Android 10 (API 29)"
-released_at: "2026-12-16"
+released_at: "2026-12-18"
 download_url: "https://github.com/zdnet214/ps-mobile-legal/releases/download/app-v1.0.17/PixelStudio-1.0.17-arm64-v8a.apk"
 latest_url: "https://github.com/zdnet214/ps-mobile-legal/releases/latest/download/psmobile-arm64-v8a.apk"
 notes_url: "https://github.com/zdnet214/ps-mobile-legal/releases/tag/app-v1.0.17"
